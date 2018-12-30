@@ -1,5 +1,5 @@
 # MinecraftP
-CheckPointPlugin for spigot server 1.12
+CheckPointPlugin for spigot server 1.12\n
 command:/loc get, /loc save ,loc tp, /want
 item:Teleporter, Register CheckPoint
 ### Download:
