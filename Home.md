@@ -1,7 +1,7 @@
 # MinecraftP
 CheckPointPlugin for spigot server 1.12
 ### Command:
-/loc get, /loc save ,loc tp, /want
+/loc get, /loc save ,/loc tp, /want
 ### Items:
 Teleporter, Register CheckPoint
 ### Permissions:
