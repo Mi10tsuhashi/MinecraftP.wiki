@@ -1,2 +1,2 @@
-### Download:
-[MinecraftP(CheckPointPlugin)](https://www.spigotmc.org/resources/minecraftp.63525/)
+[日本語](https://mi10tsuhashi.github.io/MinecraftP/)
+[English](https://www.spigotmc.org/resources/minecraftp-1-8-x-1-16-1.63525/)
